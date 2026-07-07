@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+venv311/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
